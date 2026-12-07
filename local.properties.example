@@ -1,0 +1,16 @@
+# Copy this file to local.properties (already gitignored) and fill in your credentials.
+
+# Tuya Smart Life App SDK
+THING_SMART_APPKEY=
+THING_SMART_SECRET=
+
+# Google Cloud / Google Home APIs SDK
+GOOGLE_HOME_CLOUD_PROJECT_ID=
+GOOGLE_HOME_WEB_CLIENT_ID=
+# Optional: pin a local 17.x Google Home SDK version under mavenLocal/ or ~/.m2/repository
+# GOOGLE_HOME_SDK_VERSION=17.12.0
+
+# Self-hosted Fulfillment Bridge (google-home-fulfillment)
+# Example for Android Emulator -> host: http://10.0.2.2:8787
+LUNAR_BRIDGE_URL=
+LUNAR_BRIDGE_TOKEN=

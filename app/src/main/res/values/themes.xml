@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.LunarTuya" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#070912</item>
+    </style>
+</resources>

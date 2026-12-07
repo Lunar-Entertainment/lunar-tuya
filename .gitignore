@@ -1,0 +1,28 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.jks
+*.keystore
+keystore/
+keystore.properties
+
+# Private Tuya SDK security artifacts (extracted via scripts/setup_tuya.sh)
+app/libs/security-algorithm-*.aar
+app/src/main/assets/t_s.bmp
+
+# Local Google Home APIs SDK Maven artifacts (extracted via scripts/setup_google_home.sh)
+mavenLocal/com/
+
+# Node.js Fulfillment Service artifacts
+google-home-fulfillment/node_modules/
+google-home-fulfillment/dist/
+google-home-fulfillment/.env
